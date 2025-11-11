@@ -3,9 +3,7 @@
 # 1️⃣ Kiểm tra phần tử trong set
 def kiem_tra_phan_tu(s, x):
     return x in s
-
-
-
+# day la comment
 
 # 2️⃣ Hợp, giao và hiệu của hai set
 def toan_tu_set(set1, set2):
