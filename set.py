@@ -5,6 +5,8 @@ def kiem_tra_phan_tu(s, x):
     return x in s
 
 
+
+
 # 2️⃣ Hợp, giao và hiệu của hai set
 def toan_tu_set(set1, set2):
     hop = set1 | set2          # hoặc set1.union(set2)
